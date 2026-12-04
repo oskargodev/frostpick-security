@@ -48,6 +48,11 @@ Exploit przez żądania `POST /` do aplikacji. Konkretnej podatności (CVE) nie 
 6. Postawienie nowej maszyny
 7. Rotacja kluczy
 
+
+### Wpływ
+
+Incydent wydarzył się tuż po uruchomieniu aplikacji, zanim pojawili się klienci, więc na serwerze nie było danych klientów. Zagrożone mogły być natomiast sekrety aplikacji (klucze API), dlatego zostały zrotowane.
+
 ## Wnioski
 
 Na starcie skupiłem się na uruchomieniu aplikacji i pominąłem podstawowe zabezpieczenia. Czego mnie to nauczyło:
