@@ -40,14 +40,11 @@ Nietypowe obciążenie CPU i zachowanie maszyny. Na serwerze działał xmrig ora
 Exploit przez żądania `POST /` do aplikacji. Konkretnej podatności (CVE) nie potwierdziłem.
 
 ### Reakcja
-1. Wykrycie i identyfikacja procesów
+1. Wykrycie i identyfikacja złośliwych procesów
 2. Usunięcie złośliwego oprogramowania
-3. Aktualizacja Next.js do 15.3.6
-4. Blokada `POST /` w Nginx (ruch do `/api/*` dozwolony)
-5. Włączenie fail2ban i UFW
-6. Postawienie nowej maszyny
-7. Rotacja kluczy
-
+3. Hardening: fail2ban i UFW
+4. Postawienie nowej maszyny
+5. Rotacja kluczy
 
 ### Wpływ
 
